@@ -1,6 +1,6 @@
 # Queue contract — Muse → Ana TikTok publisher (Claude)
 
-Muse delivers one video per day into `queue/`. A daily Claude job ("Ana TikTok publisher", 16:45 and 23:45 Europe/Brussels)
+Muse delivers two videos per day into `queue/`. A daily Claude job ("Ana TikTok publisher", 16:45, 21:15 and 23:45 Europe/Brussels)
 posts every **ready** manifest to **TikTok only** (Metricool brand "Dailyexplainedbyana"). Instagram is done by Muse itself.
 
 ## Files (same base name)
