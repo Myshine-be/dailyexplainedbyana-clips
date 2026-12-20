@@ -50,7 +50,4 @@ or → `failed` (`error` = reason). `posted`, `scheduled` and `failed` manifests
 - This repo is public: no passwords, tokens or personal data.
 
 ## Facebook (Mo, 20/12/2026)
-Every video the publisher posts on TikTok is also posted on Ana's own Facebook page (brand 8917569) as a Reel,
-same caption, same time. `status` stays the TikTok status; Facebook gets its own fields:
-`facebook_status` (scheduled / posted / failed / skipped_not_connected), `facebook_post_id`, `facebook_posted_url`, `facebook_error`.
-Instagram stays with Muse.
+Ana's Facebook page is posted by Muse directly via Meta, like Instagram. The Claude publisher posts on TikTok only.
