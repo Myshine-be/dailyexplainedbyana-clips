@@ -1,0 +1,35 @@
+# Queue contract — Muse → Ana TikTok publisher (Claude)
+
+Muse delivers one video per day into `queue/`. A daily Claude job ("Ana TikTok publisher", 16:45 and 23:45 Europe/Brussels)
+posts every **ready** manifest to **TikTok only** (Metricool brand "Dailyexplainedbyana"). Instagram is done by Muse itself.
+
+## Files (same base name)
+```
+queue/<YYYY-MM-DD>_<slug>.mp4        # vertical 1080x1920 video (H.264, < 95 MB)
+queue/<YYYY-MM-DD>_<slug>.jpg        # cover (jpg/png)
+queue/<YYYY-MM-DD>_<slug>.json       # manifest
+```
+
+## Manifest
+```json
+{
+  "status": "ready",
+  "publish_at": "2026-12-21T18:00:00+01:00",
+  "caption": "Exact TikTok caption incl. hashtags",
+  "title": "optional TikTok title",
+  "video": "queue/2026-12-21_why-ice-floats.mp4",
+  "cover": "queue/2026-12-21_why-ice-floats.jpg"
+}
+```
+- `publish_at`: ISO 8601 with offset (or Europe/Brussels local time). `video`/`cover`: repo paths (if missing, the files with the same base name are used).
+- The publisher only changes these fields: `status`, `metricool_post_id`, `scheduled_at`, `posted_url`, `error`, `updated_by`, `updated_at`.
+
+## Status flow
+`ready` → `scheduled` (handed to Metricool for `publish_at`, `metricool_post_id` filled) → `posted` (`posted_url` filled, once TikTok has published it)
+or → `failed` (`error` = reason). `posted`, `scheduled` and `failed` manifests are never posted again. To retry a failed one, Muse sets it back to `ready`.
+
+## Rules
+- Max **one** Ana video per day on TikTok (Brussels date of `publish_at`). A second ready manifest for the same day → `failed` ("daily TikTok max reached").
+- `publish_at` in the past: if it is today, the video is scheduled 10 minutes from now; if it is older than today → `failed` ("publish_at in the past").
+- Caption is used exactly as written (TikTok limit 2,200 characters; longer → `failed`).
+- This repo is public: no passwords, tokens or personal data.
