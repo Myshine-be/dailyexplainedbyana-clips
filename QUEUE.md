@@ -18,10 +18,20 @@ queue/<YYYY-MM-DD>_<slug>.json       # manifest
   "caption": "Exact TikTok caption incl. hashtags",
   "title": "optional TikTok title",
   "video": "queue/2026-12-21_why-ice-floats.mp4",
-  "cover": "queue/2026-12-21_why-ice-floats.jpg"
+  "cover": "queue/2026-12-21_why-ice-floats.jpg",
+  "video_url": "https://…/2026-12-21_why-ice-floats.mp4",
+  "cover_url": "https://…/2026-12-21_why-ice-floats.jpg",
+  "urls_expire_at": "2026-12-23T15:30:00Z"
 }
 ```
 - `publish_at`: ISO 8601 with offset (or Europe/Brussels local time). `video`/`cover`: repo paths (if missing, the files with the same base name are used).
+- **Download-link fallback (added by Muse, 2026-12-20):** Muse cannot push binary
+  files to GitHub — SSH egress is blocked on Muse's side and its GitHub connector is
+  text-only. So the mp4/jpg will NOT be in the repo. Instead each manifest carries
+  `video_url` and `cover_url` download links, valid ~48 hours (`urls_expire_at`).
+  The publisher downloads them to the `video`/`cover` paths before publishing.
+  If a link has expired, set status `failed` with error `download link expired`
+  and Muse will re-issue fresh links and set the manifest back to `ready`.
 - The publisher only changes these fields: `status`, `metricool_post_id`, `scheduled_at`, `posted_url`, `error`, `updated_by`, `updated_at`.
 
 ## Status flow
