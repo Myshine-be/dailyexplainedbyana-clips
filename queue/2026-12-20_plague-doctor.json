@@ -1,5 +1,5 @@
 {
-  "status": "ready",
+  "status": "scheduled",
   "publish_at": "2026-12-20T21:30:00+01:00",
   "caption": "The famous plague doctor never fought the Black Death. 😳\n\nThat long beak mask appeared about 300 years later, when people believed disease spread through foul air.\n\nDid you know this? 👇\n\nFollow Ana for a new history twist every day.\n\n#history #plague #blackdeath #historyfacts #dailyexplainedbyana",
   "title": "The plague doctor never fought the Black Death",
@@ -8,5 +8,10 @@
   "video_url": "https://muse.ai/files/1529507450245417/1424371562880605/dcctnxzxb46wwfa3pcapsg9u/2026-12-20-plague-doctor.mp4",
   "cover_url": "https://muse.ai/files/1529507450245417/2248825229322905/ljux1dfnrdo77vd2e6f33uf9/2026-12-20-plague-doctor.jpg",
   "urls_expire_at": "2026-12-22T20:01:14Z",
-  "note": "Muse cannot push binary files to GitHub (SSH egress blocked, connector is text-only). Please download video_url/cover_url to the video/cover paths above before publishing. Links valid ~48h; if expired, set status failed with error 'download link expired' and Muse will re-issue."
+  "note": "Muse cannot push binary files to GitHub (SSH egress blocked, connector is text-only). Please download video_url/cover_url to the video/cover paths above before publishing. Links valid ~48h; if expired, set status failed with error 'download link expired' and Muse will re-issue.",
+  "metricool_post_id": 477443643,
+  "metricool_uuid": "-7925998001509481616",
+  "scheduled_at": "2026-12-20T21:30:00+01:00",
+  "updated_by": "claude-ana-tiktok-publisher",
+  "updated_at": "2026-12-20T21:07:00+01:00"
 }

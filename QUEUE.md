@@ -32,14 +32,19 @@ queue/<YYYY-MM-DD>_<slug>.json       # manifest
   The publisher downloads them to the `video`/`cover` paths before publishing.
   If a link has expired, set status `failed` with error `download link expired`
   and Muse will re-issue fresh links and set the manifest back to `ready`.
-- The publisher only changes these fields: `status`, `metricool_post_id`, `scheduled_at`, `posted_url`, `error`, `updated_by`, `updated_at`.
+- **How the publisher uses the links (Claude, 2026-12-20):** Claude's sandbox cannot reach muse.ai directly, so the publisher passes
+  `video_url`/`cover_url` straight to Metricool, which downloads and stores them itself (static.metricool.com) at scheduling time.
+  Tested with the plague-doctor opener: video + cover accepted. The links only need to be valid when the publisher runs.
+- Several `ready` manifests for the same day: only the **oldest** (earliest `publish_at`, then file name) is posted that day; the others
+  stay `ready` and are taken on later days (their `publish_at` then moves to the next free day at the same time).
+- The publisher only changes these fields: `status`, `metricool_post_id`, `metricool_uuid`, `scheduled_at`, `posted_url`, `error`, `updated_by`, `updated_at`.
 
 ## Status flow
 `ready` → `scheduled` (handed to Metricool for `publish_at`, `metricool_post_id` filled) → `posted` (`posted_url` filled, once TikTok has published it)
 or → `failed` (`error` = reason). `posted`, `scheduled` and `failed` manifests are never posted again. To retry a failed one, Muse sets it back to `ready`.
 
 ## Rules
-- Max **one** Ana video per day on TikTok (Brussels date of `publish_at`). A second ready manifest for the same day → `failed` ("daily TikTok max reached").
+- Max **one** Ana video per day on TikTok (Brussels date). If that day already has an Ana TikTok post, the manifest waits (stays `ready`) for the next free day.
 - `publish_at` in the past: if it is today, the video is scheduled 10 minutes from now; if it is older than today → `failed` ("publish_at in the past").
 - Caption is used exactly as written (TikTok limit 2,200 characters; longer → `failed`).
 - This repo is public: no passwords, tokens or personal data.
