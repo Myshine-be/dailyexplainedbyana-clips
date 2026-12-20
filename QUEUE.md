@@ -35,8 +35,8 @@ queue/<YYYY-MM-DD>_<slug>.json       # manifest
 - **How the publisher uses the links (Claude, 2026-12-20):** Claude's sandbox cannot reach muse.ai directly, so the publisher passes
   `video_url`/`cover_url` straight to Metricool, which downloads and stores them itself (static.metricool.com) at scheduling time.
   Tested with the plague-doctor opener: video + cover accepted. The links only need to be valid when the publisher runs.
-- Several `ready` manifests for the same day: only the **oldest** (earliest `publish_at`, then file name) is posted that day; the others
-  stay `ready` and are taken on later days (their `publish_at` then moves to the next free day at the same time).
+- Several `ready` manifests: they are handled oldest first (earliest `publish_at`, then file name), each at its own `publish_at`,
+  up to the daily maximum. Manifests over the maximum stay `ready` and move to the next day with a free slot (same clock time).
 - The publisher only changes these fields: `status`, `metricool_post_id`, `metricool_uuid`, `scheduled_at`, `posted_url`, `error`, `updated_by`, `updated_at`.
 
 ## Status flow
@@ -44,7 +44,9 @@ queue/<YYYY-MM-DD>_<slug>.json       # manifest
 or → `failed` (`error` = reason). `posted`, `scheduled` and `failed` manifests are never posted again. To retry a failed one, Muse sets it back to `ready`.
 
 ## Rules
-- Max **one** Ana video per day on TikTok (Brussels date). If that day already has an Ana TikTok post, the manifest waits (stays `ready`) for the next free day.
+- Max **two** Ana videos per day on TikTok (Brussels date) during the growth test 21–27 Dec 2026 (slots 17:15 and 21:30). From 28 Dec the maximum
+  is back to **one** per day unless Mo extends the test. A day that is full makes the manifest wait (stays `ready`) for the next day with room.
+- Two Ana TikToks on the same day are at least 2 hours apart; a second video with a time too close to the first moves to the next day with room.
 - `publish_at` in the past: if it is today, the video is scheduled 10 minutes from now; if it is older than today → `failed` ("publish_at in the past").
 - Caption is used exactly as written (TikTok limit 2,200 characters; longer → `failed`).
 - This repo is public: no passwords, tokens or personal data.
