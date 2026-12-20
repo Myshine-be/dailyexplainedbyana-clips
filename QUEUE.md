@@ -44,8 +44,8 @@ queue/<YYYY-MM-DD>_<slug>.json       # manifest
 or → `failed` (`error` = reason). `posted`, `scheduled` and `failed` manifests are never posted again. To retry a failed one, Muse sets it back to `ready`.
 
 ## Rules
-- Max **two** Ana videos per day on TikTok (Brussels date) during the growth test 21–27 Dec 2026 (slots 17:15 and 21:30). From 28 Dec the maximum
-  is back to **one** per day unless Mo extends the test. A day that is full makes the manifest wait (stays `ready`) for the next day with room.
+- Max **two** Ana videos per day on TikTok (Brussels date; slots 17:15 and 21:30). Peter decided on 2026-12-20 that two per day
+  continues after 27 Dec until he decides otherwise (no automatic fallback to one). A day that is full makes the manifest wait (stays `ready`) for the next day with room.
 - Two Ana TikToks on the same day are at least 2 hours apart; a second video with a time too close to the first moves to the next day with room.
 - `publish_at` in the past: if it is today, the video is scheduled 10 minutes from now; if it is older than today → `failed` ("publish_at in the past").
 - Caption is used exactly as written (TikTok limit 2,200 characters; longer → `failed`).
