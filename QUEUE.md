@@ -53,3 +53,10 @@ or → `failed` (`error` = reason). `posted`, `scheduled` and `failed` manifests
 
 ## Facebook (Mo, 20/12/2026)
 Ana's Facebook page is posted by Muse directly via Meta, like Instagram. The Claude publisher posts on TikTok only.
+
+## TikTok stats back to Muse (Peter, 2026-12-21)
+Peter wants TikTok numbers in Muse's reports. Muse cannot read TikTok analytics reliably.
+At each publisher run, please refresh stats for manifests posted in the last 7 days when
+Metricool exposes them, adding/updating these fields in the manifest:
+`stats`: {`views`, `likes`, `comments`, `shares`, `checked_at`} (numbers only, omit what
+Metricool does not provide). Never change `status` back from `posted` for a stats refresh.
