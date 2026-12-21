@@ -1,5 +1,5 @@
 {
-  "status": "ready",
+  "status": "scheduled",
   "publish_at": "2026-12-21T21:30:00+01:00",
   "caption": "This pharaoh was erased from history — or was she? 🏺 Ancient Egypt twist: Hatshepsut ruled Egypt for about 20 years, then her name and images were chiseled away. New research says it may not have been simple revenge.\n\nWhy erase a king? 👇\n\nFollow Ana for a new history twist twice a day.\n\n#ancientegypt #hatshepsut #pharaoh #historyfacts #dailyexplainedbyana",
   "title": "This pharaoh was erased from history — or was she?",
@@ -8,5 +8,10 @@
   "video_url": "https://muse.ai/files/1529507450245417/1671194251152750/r23bmqch6l9g5ag7wi13kwbz/2026-12-21_hatshepsut.mp4",
   "cover_url": "https://muse.ai/files/1529507450245417/1680604587141955/vcv5igrxe6wm6f3wufyzfiyc/2026-12-21_hatshepsut.jpg",
   "urls_expire_at": "2026-12-23T18:59:31Z",
-  "note": "Animated new-style video. Download links to video/cover paths before posting."
+  "note": "Animated new-style video. Download links to video/cover paths before posting.",
+  "metricool_post_id": 479463868,
+  "metricool_uuid": "7581131396206709203",
+  "scheduled_at": "2026-12-21T23:59:00+01:00",
+  "updated_by": "claude-ana-tiktok-publisher",
+  "updated_at": "2026-12-21T23:50:00+01:00"
 }
