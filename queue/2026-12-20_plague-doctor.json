@@ -13,7 +13,14 @@
   "metricool_uuid": "-7925998001509481616",
   "scheduled_at": "2026-12-20T21:30:00+01:00",
   "updated_by": "claude-ana-tiktok-publisher",
-  "updated_at": "2026-12-20T21:32:00+01:00",
-  "posted_url": "https://www.tiktok.com/video/7721486481516611606",
-  "tiktok_video_id": "7721486481516611606"
+  "updated_at": "2026-12-21T10:40:00+01:00",
+  "posted_url": "https://www.tiktok.com/@dailyexplainedbyana/video/7721486579272895766",
+  "tiktok_video_id": "7721486579272895766",
+  "stats": {
+    "views": 1706,
+    "likes": 9,
+    "comments": 2,
+    "shares": 0,
+    "checked_at": "2026-12-21T10:40:00+01:00"
+  }
 }
