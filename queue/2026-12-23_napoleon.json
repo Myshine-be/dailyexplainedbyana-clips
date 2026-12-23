@@ -4,7 +4,7 @@
   "cover_url": "https://muse.ai/files/1529507450245417/2144359029516034/wogfos88eerorbasy8urkt25/2026-12-23_napoleon-cover.jpg",
   "note": "AI-generated version (Power test 23/12). Do NOT post the engine version of this topic.",
   "publish_at": "2026-12-23T21:30:00+01:00",
-  "status": "scheduled",
+  "status": "posted",
   "title": "Napoleon wasn't short — a ruler lied",
   "urls_expire_at": "2026-12-25T09:16:15Z",
   "video": "queue/2026-12-23_napoleon.mp4",
@@ -13,5 +13,7 @@
   "metricool_uuid": "-6086805272797230074",
   "scheduled_at": "2026-12-23T21:30:00+01:00",
   "updated_by": "claude-ana-tiktok-publisher",
-  "updated_at": "2026-12-23T16:49:00+01:00"
+  "updated_at": "2026-12-23T23:49:00+01:00",
+  "posted_url": "https://www.tiktok.com/@dailyexplainedbyana/video/7722599862004403478",
+  "tiktok_video_id": "7722599862004403478"
 }
