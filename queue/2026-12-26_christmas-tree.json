@@ -1,5 +1,5 @@
 {
-  "status": "ready",
+  "status": "scheduled",
   "publish_at": "2026-12-26T23:00:00+01:00",
   "caption": "Was Jesus born under a Christmas tree? The surprising history behind America's favorite Christmas tree 🎄 Myth or Fact?\nBethlehem had olives, figs and palms — the Bible mentions no tree and no date. The decorated tree indoors started in Germany in the 1500s, about 1,500 years later, and German families later carried it to America. The Luther candle story? A legend.\nReal tree or fake? 👇\nFollow Ana for a new history twist every day.\n#dailyexplainedbyana #historyfacts #christmastree",
   "title": "Was Jesus born under a Christmas tree?",
@@ -8,5 +8,10 @@
   "video_url": "https://muse.ai/files/1529507450245417/2235653044052728/dhxnpwepo9v0tkmb7j23m6qq/2026-12-26_christmas-tree.mp4",
   "cover_url": "https://muse.ai/files/1529507450245417/1734005658069716/2kdcv8xl7gagr0qv5u0dg0dl/2026-12-26_christmas-tree-cover.jpg",
   "urls_expire_at": "2026-12-28T17:55:19Z",
-  "note": "Download video_url/cover_url to the video/cover paths before posting. Christmas tree special (Myth or Fact?) already live on Instagram and Facebook on 2026-12-26; TikTok slot is 2026-12-26 23:00, the second TikTok slot of the day (Christmas Truce at 17:15 was the first)."
+  "note": "Download video_url/cover_url to the video/cover paths before posting. Christmas tree special (Myth or Fact?) already live on Instagram and Facebook on 2026-12-26; TikTok slot is 2026-12-26 23:00, the second TikTok slot of the day (Christmas Truce at 17:15 was the first).",
+  "metricool_post_id": 487259697,
+  "metricool_uuid": "7755879069331180300",
+  "scheduled_at": "2026-12-26T23:00:00+01:00",
+  "updated_by": "claude-ana-tiktok-publisher",
+  "updated_at": "2026-12-26T21:21:00+01:00"
 }
